@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denim Composite Fabric | Heat Protection Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Background decorative elements -->
+        <div class="bg-circle circle-1"></div>
+        <div class="bg-circle circle-2"></div>
+        <div class="bg-circle circle-3"></div>
+        <div class="bg-circle circle-4"></div>
+        
+        <!-- Header -->
+        <header class="animate__animated animate__fadeInDown">
+            <div class="header-content">
+                <h1><i class="fas fa-layer-group"></i> Denim Composite Fabric</h1>
+                <p class="subtitle">Advanced Heat & Fire Protection Technology</p>
+                <div class="tech-tags">
+                    <span class="tech-tag">4-Layer Protection</span>
+                    <span class="tech-tag">Heat Resistant</span>
+                    <span class="tech-tag">Industrial Grade</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- 4-layer diagram section -->
+            <section class="section diagram-section animate__animated animate__fadeInUp">
+                <div class="section-header">
+                    <h2><i class="fas fa-project-diagram"></i> Composite Layer Structure</h2>
+                    <p class="section-description">Click on each layer to explore its unique composition and protective function</p>
+                </div>
+                
+                <div class="layers-container">
+                    <div class="layer" data-layer="1">
+                        <div class="layer-number">1</div>
+                        <div class="layer-visual denim">
+                            <div class="layer-icon"><i class="fas fa-shield-alt"></i></div>
+                        </div>
+                        <h3>Denim</h3>
+                        <p class="layer-name">Outer Protective Layer</p>
+                        <div class="layer-click-hint">
+                            <i class="fas fa-hand-pointer"></i> Click for details
+                        </div>
+                    </div>
+                    
+                    <div class="layer" data-layer="2">
+                        <div class="layer-number">2</div>
+                        <div class="layer-visual treated-cotton">
+                            <div class="layer-icon"><i class="fas fa-filter"></i></div>
+                        </div>
+                        <h3>Treated Cotton + Charcoal</h3>
+                        <p class="layer-name">Heat Absorption Layer</p>
+                        <div class="layer-click-hint">
+                            <i class="fas fa-hand-pointer"></i> Click for details
+                        </div>
+                    </div>
+                    
+                    <div class="layer" data-layer="3">
+                        <div class="layer-number">3</div>
+                        <div class="layer-visual foil">
+                            <div class="layer-icon"><i class="fas fa-sun"></i></div>
+                        </div>
+                        <h3>Aluminum Foil</h3>
+                        <p class="layer-name">Heat Reflection Layer</p>
+                        <div class="layer-click-hint">
+                            <i class="fas fa-hand-pointer"></i> Click for details
+                        </div>
+                    </div>
+                    
+                    <div class="layer" data-layer="4">
+                        <div class="layer-number">4</div>
+                        <div class="layer-visual muslin">
+                            <div class="layer-icon"><i class="fas fa-user-shield"></i></div>
+                        </div>
+                        <h3>Inner Muslin</h3>
+                        <p class="layer-name">Comfort & Insulation Layer</p>
+                        <div class="layer-click-hint">
+                            <i class="fas fa-hand-pointer"></i> Click for details
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="layer-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="connector-text">Heat Flow Direction</div>
+                </div>
+            </section>
+
+            <!-- Heat test animation section -->
+            <section class="section heat-test-section animate__animated animate__fadeInUp">
+                <div class="section-header">
+                    <h2><i class="fas fa-fire"></i> Heat Resistance Test</h2>
+                    <p class="section-description">Simulate how the composite fabric responds to intense heat exposure</p>
+                </div>
+                
+                <div class="heat-test-container">
+                    <div class="heat-source">
+                        <div class="heat-icon" id="heat-icon">
+                            <i class="fas fa-fire-flame-curved"></i>
+                        </div>
+                        <div class="heat-pulse"></div>
+                        <p class="heat-label">Heat Source</p>
+                        <div class="heat-intensity">HIGH INTENSITY</div>
+                    </div>
+                    
+                    <div class="heat-arrow">
+                        <i class="fas fa-long-arrow-alt-right"></i>
+                    </div>
+                    
+                    <div class="fabric-panel" id="fabric-panel">
+                        <div class="fabric-texture"></div>
+                        <div class="fabric-layers-indicator">
+                            <div class="layer-indicator l1"></div>
+                            <div class="layer-indicator l2"></div>
+                            <div class="layer-indicator l3"></div>
+                            <div class="layer-indicator l4"></div>
+                        </div>
+                        <p class="fabric-label">4-Layer Composite Fabric</p>
+                        <div class="protection-label">HEAT PROTECTION ACTIVE</div>
+                    </div>
+                    
+                    <div class="heat-arrow">
+                        <i class="fas fa-long-arrow-alt-right"></i>
+                    </div>
+                    
+                    <div class="temperature-bar-container">
+                        <div class="temperature-header">
+                            <h3>Temperature Barrier</h3>
+                            <div class="temp-unit">°C</div>
+                        </div>
+                        <div class="temperature-scale">
+                            <span>0°</span>
+                            <span>25°</span>
+                            <span>50°</span>
+                            <span>75°</span>
+                            <span class="danger-temp">100°</span>
+                        </div>
+                        <div class="temperature-bar">
+                            <div class="temperature-fill" id="temperature-fill"></div>
+                            <div class="temperature-markers">
+                                <div class="marker safe"></div>
+                                <div class="marker warning"></div>
+                                <div class="marker danger"></div>
+                            </div>
+                        </div>
+                        <div class="current-temp-container">
+                            <div class="current-temp-label">CURRENT TEMPERATURE</div>
+                            <div class="current-temp" id="current-temp">25°C</div>
+                            <div class="temp-status" id="temp-status">SAFE</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="start-heat" class="btn btn-primary btn-hero">
+                        <i class="fas fa-play-circle"></i> START HEAT TEST
+                    </button>
+                    <button id="reset-heat" class="btn btn-secondary">
+                        <i class="fas fa-redo"></i> RESET TEST
+                    </button>
+                </div>
+            </section>
+
+            <!-- Comparison animation section -->
+            <section class="section comparison-section animate__animated animate__fadeInUp">
+                <div class="section-header">
+                    <h2><i class="fas fa-balance-scale-right"></i> Performance Comparison</h2>
+                    <p class="section-description">Direct comparison between regular cloth and composite fabric under identical heat conditions</p>
+                </div>
+                
+                <div class="comparison-header">
+                    <div class="comparison-title">
+                        <h3>Heat Transfer Rate</h3>
+                        <p>Time elapsed: <span id="time-elapsed">0s</span></p>
+                    </div>
+                    <div class="comparison-stats">
+                        <div class="stat">
+                            <div class="stat-value" id="regular-stat">0%</div>
+                            <div class="stat-label">Regular Cloth</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value" id="composite-stat">0%</div>
+                            <div class="stat-label">Composite Fabric</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value" id="difference-stat">0%</div>
+                            <div class="stat-label">Difference</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="comparison-container">
+                    <div class="comparison-item">
+                        <div class="comparison-label negative">
+                            <i class="fas fa-exclamation-triangle"></i> Regular Cloth
+                        </div>
+                        <div class="cloth-rectangle" id="regular-cloth">
+                            <div class="heat-indicator" id="regular-heat"></div>
+                            <div class="cloth-label">Standard Cotton Fabric</div>
+                            <div class="cloth-icon"><i class="fas fa-tshirt"></i></div>
+                            <div class="heat-warning" id="regular-warning">
+                                <i class="fas fa-exclamation"></i> Rapid Heat Transfer
+                            </div>
+                        </div>
+                        <div class="heat-speed fast-heat">
+                            <i class="fas fa-tachometer-alt-fast"></i> Fast Heat Transfer
+                            <div class="speed-bar">
+                                <div class="speed-fill fast"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="vs-circle">
+                        <span>VS</span>
+                    </div>
+                    
+                    <div class="comparison-item">
+                        <div class="comparison-label positive">
+                            <i class="fas fa-check-circle"></i> Composite Fabric
+                        </div>
+                        <div class="cloth-rectangle" id="composite-cloth">
+                            <div class="heat-indicator" id="composite-heat"></div>
+                            <div class="cloth-label">4-Layer Composite</div>
+                            <div class="cloth-icon"><i class="fas fa-layer-group"></i></div>
+                            <div class="heat-warning" id="composite-warning">
+                                <i class="fas fa-shield-alt"></i> Heat Protection Active
+                            </div>
+                        </div>
+                        <div class="heat-speed slow-heat">
+                            <i class="fas fa-tachometer-alt-slow"></i> Slow Heat Transfer
+                            <div class="speed-bar">
+                                <div class="speed-fill slow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="start-comparison" class="btn btn-primary btn-hero">
+                        <i class="fas fa-play-circle"></i> START COMPARISON TEST
+                    </button>
+                    <button id="reset-comparison" class="btn btn-secondary">
+                        <i class="fas fa-redo"></i> RESET TEST
+                    </button>
+                </div>
+            </section>
+
+            <!-- Information section -->
+            <section class="section info-section animate__animated animate__fadeInUp">
+                <div class="section-header">
+                    <h2><i class="fas fa-info-circle"></i> Technology Advantages</h2>
+                    <p class="section-description">Key benefits of using composite fabric for heat protection</p>
+                </div>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-temperature-high"></i>
+                        </div>
+                        <h3>Superior Heat Resistance</h3>
+                        <p>The 4-layer structure provides up to 8x better heat insulation compared to regular fabrics, significantly delaying heat transfer to the skin.</p>
+                        <div class="info-card-footer">
+                            <span class="card-tag">Protection</span>
+                            <span class="card-tag">Safety</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>Industrial Applications</h3>
+                        <p>Ideal for protective clothing in welding, firefighting, foundries, metalworking, glass manufacturing, and other high-heat environments.</p>
+                        <div class="info-card-footer">
+                            <span class="card-tag">Industrial</span>
+                            <span class="card-tag">Professional</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Breathable & Comfortable</h3>
+                        <p>Despite exceptional protective qualities, the fabric maintains breathability and comfort for extended wear periods without compromising safety.</p>
+                        <div class="info-card-footer">
+                            <span class="card-tag">Comfort</span>
+                            <span class="card-tag">Ergonomics</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Footer CTA -->
+            <div class="cta-section animate__animated animate__fadeInUp">
+                <div class="cta-content">
+                    <h3>Experience Advanced Fabric Protection</h3>
+                    <p>This interactive demonstration showcases the revolutionary 4-layer composite fabric technology designed for maximum heat protection.</p>
+                    <div class="cta-buttons">
+                        <button id="demo-all" class="btn btn-cta">
+                            <i class="fas fa-rocket"></i> RUN FULL DEMO
+                        </button>
+                        <button id="learn-more" class="btn btn-outline">
+                            <i class="fas fa-book"></i> LEARN MORE
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <!-- <footer class="animate__animated animate__fadeInUp">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-layer-group"></i>
+                    <span>Composite Fabric Tech</span>
+                </div>
+                <p class="footer-tagline">Advanced Heat Protection Through Multi-Layer Innovation</p>
+                <div class="footer-info">
+                    <p>This web application works completely offline - no internet required after initial load.</p>
+                    <p class="footer-note">Interactive Demonstration | Educational Tool | Technology Showcase</p>
+                </div>
+            </div>
+        </footer> -->
+    </div>
+
+    <!-- Layer Info Modal -->
+    <div class="modal" id="layer-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title"><i class="fas fa-info-circle"></i> Layer Information</h2>
+                <button class="close-modal" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="layer-preview-container">
+                    <div class="layer-preview" id="modal-layer-preview">
+                        <div class="layer-icon-large" id="modal-layer-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="layer-number-display">
+                        Layer <span id="modal-layer-number">1</span>
+                    </div>
+                </div>
+                
+                <div class="layer-info-grid">
+                    <div class="info-item highlight">
+                        <h3><i class="fas fa-tag"></i> Layer Name</h3>
+                        <p id="modal-name">Denim</p>
+                    </div>
+                    <div class="info-item">
+                        <h3><i class="fas fa-pallet"></i> Material Composition</h3>
+                        <p id="modal-material">Heavyweight cotton denim with tight weave</p>
+                    </div>
+                    <div class="info-item">
+                        <h3><i class="fas fa-cogs"></i> Primary Function</h3>
+                        <p id="modal-function">Primary protective layer against abrasion and initial heat</p>
+                    </div>
+                    <div class="info-item">
+                        <h3><i class="fas fa-question-circle"></i> Why This Layer Matters</h3>
+                        <p id="modal-why">Provides durable outer shell that resists tears and cuts while offering first line of defense against heat</p>
+                    </div>
+                    <div class="info-item full-width">
+                        <h3><i class="fas fa-lightbulb"></i> Key Benefit</h3>
+                        <p id="modal-benefit">Exceptional durability combined with initial thermal resistance makes this layer crucial for industrial applications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-info-circle toast-icon"></i>
+            <span class="toast-message" id="toast-message">Click on any layer to see details</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
